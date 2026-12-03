@@ -1,0 +1,35 @@
+export const SEARCH_SECTION_CONTENT = {
+  eyebrow: 'Find Your Route',
+  heading: 'Plan your next journey',
+  headingAccent: 'across India',
+  subheading:
+    'Enter your preferred destination, travel style, and dates to prepare a tailored trip inquiry.',
+  suggestedDestinations: [
+    'Spiti Valley, Himachal Pradesh',
+    'Udaipur, Rajasthan',
+    'Alleppey & Munnar, Kerala',
+    'Leh & Ladakh',
+    'Rishikesh, Uttarakhand',
+    'Coorg, Karnataka',
+    'Varanasi, Uttar Pradesh',
+    'Jaisalmer, Rajasthan',
+    'Sohra & Shillong, Meghalaya',
+    'Rann of Kutch, Gujarat',
+    'Mahabalipuram, Tamil Nadu',
+    'Gangtok & Tsomgo, Sikkim',
+  ],
+  tripTypes: [
+    'All Experiences',
+    'Mountain & Valley',
+    'Heritage & Culture',
+    'Backwaters & Coast',
+    'Wellness & Retreat',
+  ],
+  travelerOptions: [
+    '1 Traveler',
+    '2 Travelers',
+    '3 Travelers',
+    '4 Travelers',
+    '5+ Group',
+  ],
+};

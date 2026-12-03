@@ -1,0 +1,356 @@
+.trip-planner {
+  background-color: var(--color-white);
+  padding: var(--space-section) 0;
+  border-bottom: 1px solid var(--color-muted);
+}
+
+.trip-planner__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.trip-planner__intro {
+  max-width: 480px;
+}
+
+.trip-planner__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+
+.trip-planner__eyebrow-line {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--color-accent);
+}
+
+.trip-planner__heading {
+  font-size: clamp(1.75rem, 3vw, 2.375rem);
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+.trip-planner__description {
+  font-size: 0.96875rem;
+  line-height: 1.7;
+  color: var(--color-text);
+  margin-bottom: var(--space-xl);
+}
+
+.trip-planner__features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.trip-planner__feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.trip-planner__feature-icon-box {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.trip-planner__feature-icon {
+  color: var(--color-primary);
+}
+
+.trip-planner__feature-title {
+  font-family: var(--font-heading);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 0.2rem;
+}
+
+.trip-planner__feature-desc {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+/* Interactive Sample Workspace Card */
+.trip-planner__workspace {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.trip-planner__workspace-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 0.95rem var(--space-lg);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.trip-planner__workspace-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.trip-planner__workspace-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.trip-planner__sample-tag {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  border: 1px solid rgba(245, 241, 232, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.6rem;
+}
+
+.trip-planner__workspace-body {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.trip-planner__controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.trip-planner__control-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.trip-planner__control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.trip-planner__control-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.trip-planner__btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.trip-planner__option-btn {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.trip-planner__option-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.trip-planner__option-btn--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.trip-planner__option-btn--active:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.trip-planner__draft {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.trip-planner__draft-header {
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-muted);
+}
+
+.trip-planner__draft-title {
+  font-family: var(--font-heading);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.trip-planner__draft-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  animation: fadeInSoft 240ms ease both;
+}
+
+.trip-planner__draft-item {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.trip-planner__draft-day {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.trip-planner__workspace-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.trip-planner__footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.trip-planner__icon-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-muted);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.trip-planner__icon-btn:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-muted);
+}
+
+.trip-planner__icon-btn--whatsapp {
+  border-color: var(--color-primary);
+  border-width: 2px;
+}
+
+.trip-planner__save-btn,
+.trip-planner__inquire-btn {
+  height: 38px;
+  padding: 0 0.85rem;
+  font-size: 0.8125rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.trip-planner__save-btn {
+  color: var(--color-primary);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-muted);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.trip-planner__save-btn:hover,
+.trip-planner__save-btn--saved {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.trip-planner__apply-btn {
+  flex-shrink: 0;
+  height: 38px;
+  padding: 0 1.05rem;
+  font-size: 0.84375rem;
+}
+
+@media (max-width: 960px) {
+  .trip-planner__layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .trip-planner__intro {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 640px) {
+  .trip-planner {
+    padding: var(--space-2xl) 0;
+  }
+
+  .trip-planner__workspace-bar {
+    padding: 0.85rem var(--space-md);
+  }
+
+  .trip-planner__workspace-body {
+    padding: var(--space-md);
+  }
+
+  .trip-planner__control-split {
+    grid-template-columns: 1fr;
+  }
+
+  .trip-planner__draft-item {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .trip-planner__workspace-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .trip-planner__apply-btn {
+    width: 100%;
+  }
+}

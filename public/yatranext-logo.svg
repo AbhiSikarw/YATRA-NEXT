@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 60" fill="none">
+  <rect width="264" height="60" fill="#F5F1E8" />
+
+  <!-- Heritage Pine Travel Medallion -->
+  <circle cx="30" cy="30" r="24" fill="#173F35" stroke="#173F35" stroke-width="1.5" />
+  <circle cx="30" cy="30" r="20.4" stroke="#C58B55" stroke-width="0.9" stroke-opacity="0.85" />
+
+  <!-- Top 4-point Compass Star -->
+  <path
+    d="M30 11.5L31.4 15.1L35 16.5L31.4 17.9L30 21.5L28.6 17.9L25 16.5L28.6 15.1L30 11.5Z"
+    fill="#C58B55"
+  />
+  <circle cx="13.2" cy="30" r="1.1" fill="#C58B55" fill-opacity="0.85" />
+  <circle cx="46.8" cy="30" r="1.1" fill="#C58B55" fill-opacity="0.85" />
+
+  <!-- Sculpted 'Y' (Yatra) -->
+  <path
+    d="M18.2 23.8L23.4 31.6L28.6 23.8M23.4 31.6V39.2"
+    stroke="#F5F1E8"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Sculpted 'N' + forward compass tip (Next) -->
+  <path
+    d="M31.8 39.2V23.8L40.2 39.2V23.8"
+    stroke="#C58B55"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M37.9 26.1L40.2 22.8L42.5 26.1"
+    stroke="#C58B55"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Sweeping Horizon Curve -->
+  <path
+    d="M18.5 43.2C25.2 40.8 34.8 40.8 41.5 43.2"
+    stroke="#F5F1E8"
+    stroke-width="1.25"
+    stroke-opacity="0.72"
+    stroke-linecap="round"
+  />
+
+  <!-- Wordmark: Yatra Next -->
+  <text
+    x="66"
+    y="32"
+    font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+    font-size="26"
+    font-weight="700"
+    fill="#173F35"
+  >
+    Yatra
+    <tspan font-style="italic" font-weight="600" fill="#C58B55"> Next</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <line x1="66" y1="43" x2="80" y2="43" stroke="#C58B55" stroke-width="1.5" />
+  <text
+    x="87"
+    y="46.2"
+    font-family="'Inter', Arial, sans-serif"
+    font-size="8.8"
+    font-weight="600"
+    letter-spacing="1.5"
+    fill="#333A34"
+  >
+    EXPLORE MORE. TRAVEL BETTER.
+  </text>
+</svg>

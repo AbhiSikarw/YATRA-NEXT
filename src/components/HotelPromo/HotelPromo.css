@@ -1,0 +1,213 @@
+.hotel-promo {
+  background-color: var(--color-secondary);
+  padding: var(--space-section) 0;
+  border-bottom: 1px solid var(--color-muted);
+}
+
+.hotel-promo__card {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.hotel-promo__media-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.hotel-promo__media {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-muted);
+  background-color: var(--color-muted);
+}
+
+.hotel-promo__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fadeInSoft 280ms ease both;
+}
+
+.hotel-promo__caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  color: var(--color-text);
+}
+
+.hotel-promo__caption-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.hotel-promo__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.hotel-promo__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+
+.hotel-promo__eyebrow-line {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--color-accent);
+}
+
+.hotel-promo__heading {
+  font-size: clamp(1.625rem, 2.8vw, 2.25rem);
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+.hotel-promo__description {
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  margin-bottom: var(--space-lg);
+}
+
+.hotel-promo__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.hotel-promo__tab {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--color-text);
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.hotel-promo__tab:hover {
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.hotel-promo__tab--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.hotel-promo__tab--active:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.hotel-promo__panel {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  margin-bottom: var(--space-lg);
+  animation: fadeInSoft 240ms ease both;
+}
+
+.hotel-promo__panel-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.hotel-promo__panel-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.hotel-promo__panel-title {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.hotel-promo__panel-summary {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.hotel-promo__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.hotel-promo__highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-size: 0.84375rem;
+  color: var(--color-text);
+}
+
+.hotel-promo__check-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.hotel-promo__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.hotel-promo__note {
+  font-size: 0.8125rem;
+  color: var(--color-text);
+  opacity: 0.85;
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .hotel-promo__card {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 640px) {
+  .hotel-promo {
+    padding: var(--space-2xl) 0;
+  }
+
+  .hotel-promo__card {
+    padding: var(--space-md);
+  }
+
+  .hotel-promo__cta {
+    width: 100%;
+  }
+}
